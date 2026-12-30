@@ -318,8 +318,9 @@ If you do not accept these terms, do not use this software.
 
 ## License
 
-**Proprietary software, all rights reserved**: free to use without modification, for lawful purposes only. Modification,
-redistribution and sale are forbidden without written permission. See [LICENSE](LICENSE).
+**Proprietary software, all rights reserved**: free to use, for lawful purposes only. The only allowed modification is
+adding your own proxy sources to the two `regular.js` files; any other modification, redistribution and sale are
+forbidden without written permission. See [LICENSE](LICENSE).
 
 If you like the project, a star on GitHub is appreciated. It is never asked for in exchange for a key.
 
@@ -642,7 +643,8 @@ Si tu n'acceptes pas ces conditions, n'utilise pas ce logiciel.
 
 ## Licence
 
-Logiciel **propriétaire, tous droits réservés** : utilisation gratuite sans modification, à des fins licites uniquement. La
-modification, la redistribution et la vente sont interdites sans autorisation écrite. Voir [LICENSE](LICENSE).
+Logiciel **propriétaire, tous droits réservés** : utilisation gratuite, à des fins licites uniquement. La seule modification
+autorisée est l'ajout de tes propres sources de proxys dans les deux fichiers `regular.js` ; toute autre modification,
+la redistribution et la vente sont interdites sans autorisation écrite. Voir [LICENSE](LICENSE).
 
 Si le projet te plaît, une étoile sur GitHub fait plaisir. Elle n'est jamais demandée en échange d'une clé.

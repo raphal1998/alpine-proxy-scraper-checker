@@ -1,5 +1,5 @@
 LICENCE PROPRIÉTAIRE ALPINE-SCRAPE
-Version 1.0 - Copyright (c) 2026 Raphal1998. Tous droits réservés.
+Version 1.1 - Copyright (c) 2026 Raphal1998. Tous droits réservés.
 (An English version follows. En cas de divergence, le texte français fait foi.)
 
 1. OBJET ET ACCEPTATION
@@ -12,9 +12,13 @@ L'auteur accorde un droit personnel, gratuit, non exclusif, non transférable et
 Logiciel et de l'exécuter, sans le modifier, sur vos propres appareils, à des fins licites. Remplir le fichier
 .env, choisir les réglages prévus par les menus et utiliser les listes produites ne sont pas des modifications.
 
+SEULE MODIFICATION AUTORISÉE : ajouter vos propres sources de proxys dans les fichiers proxbypass/http/regular.js
+et proxbypass/socks/regular.js, pour votre usage personnel. Aucune autre modification n'est autorisée, ni dans ces
+deux fichiers, ni dans le reste du Logiciel. La version ainsi complétée ne peut pas être redistribuée.
+
 3. INTERDICTIONS
 Sans autorisation écrite préalable de l'auteur, il est interdit :
-a) de modifier, adapter, traduire ou corriger le Logiciel, ou d'en créer une oeuvre dérivée ;
+a) sauf l'ajout de sources prévu à l'article 2, de modifier, adapter, traduire ou corriger le Logiciel, ou d'en créer une oeuvre dérivée ;
 b) de le redistribuer, publier, héberger, partager ou mettre à disposition, modifié ou non ;
 c) de le vendre, louer, sous-licencier ou exploiter commercialement, ou de l'intégrer à un autre produit ou service ;
 d) d'en reprendre tout ou partie dans un autre programme ;
@@ -70,7 +74,8 @@ Contact et demandes d'autorisation : Discord « raphal1998 ».
 
 ALPINE-SCRAPE PROPRIETARY LICENSE (summary translation) - All rights reserved.
 You may download and run the unmodified software on your own devices, for lawful purposes only. Without prior
-written permission you may not modify, redistribute, publish, sell, sublicense or reuse any part of it, remove
+written permission you may not modify (the only allowed change is adding your own proxy sources to
+proxbypass/http/regular.js and proxbypass/socks/regular.js, for your personal use), redistribute, publish, sell, sublicense or reuse any part of it, remove
 notices, or bypass API keys and quotas. Illegal use is strictly forbidden. The software is provided "as is",
 without any warranty; to the extent permitted by law the author accepts no liability, and you indemnify the author
 against claims arising from your use. Any breach ends the license immediately. Third-party components keep their
