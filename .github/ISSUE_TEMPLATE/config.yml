@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Account, key & support / Compte, clé & support
+    url: https://proxy.alpine-makers.ch
+    about: Free key, quota, support. / Clé gratuite, quota, support.
+  - name: API documentation / Documentation de l'API
+    url: https://proxy.alpine-makers.ch/doc
+    about: Parameters and examples. / Paramètres et exemples.

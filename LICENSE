@@ -1,5 +1,5 @@
 LICENCE PROPRIÉTAIRE ALPINE-SCRAPE
-Version 1.1 - Copyright (c) 2026 Raphal1998. Tous droits réservés.
+Version 1.2 - 31 décembre 2026 - Copyright (c) 2026 Raphal1998 — Alpine Makers (Suisse). Tous droits réservés.
 (An English version follows. En cas de divergence, le texte français fait foi.)
 
 1. OBJET ET ACCEPTATION
@@ -12,13 +12,21 @@ L'auteur accorde un droit personnel, gratuit, non exclusif, non transférable et
 Logiciel et de l'exécuter, sans le modifier, sur vos propres appareils, à des fins licites. Remplir le fichier
 .env, choisir les réglages prévus par les menus et utiliser les listes produites ne sont pas des modifications.
 
-SEULE MODIFICATION AUTORISÉE : ajouter vos propres sources de proxys dans les fichiers proxbypass/http/regular.js
-et proxbypass/socks/regular.js, pour votre usage personnel. Aucune autre modification n'est autorisée, ni dans ces
-deux fichiers, ni dans le reste du Logiciel. La version ainsi complétée ne peut pas être redistribuée.
+MODIFICATIONS AUTORISÉES (POUR VOTRE USAGE PERSONNEL UNIQUEMENT) : par exception à l'article 3, vous pouvez :
+a) ajouter vos propres sources de proxys dans les fichiers proxbypass/http/regular.js et proxbypass/socks/regular.js ;
+b) créer vos propres méthodes de collecte, sous la forme de nouveaux fichiers placés uniquement dans le dossier
+   proxbypass (par exemple dans proxbypass/http/ ou proxbypass/socks/), sans modifier les fichiers existants.
+Ces ajouts sont réservés à votre usage personnel. Aucune autre modification n'est autorisée, où que ce soit dans
+le Logiciel. Une version ainsi complétée ne peut être ni redistribuée, ni publiée, ni partagée.
+
+CONTRIBUTIONS : si vous choisissez d'envoyer à l'auteur une source, une méthode ou toute autre modification (par
+message, par une issue ou une pull request GitHub), vous accordez à l'auteur un droit mondial, irrévocable, gratuit
+et pouvant être sous-licencié d'utiliser, de modifier et d'intégrer cette contribution au Logiciel, sans
+contrepartie. Vous garantissez avoir le droit de la fournir.
 
 3. INTERDICTIONS
 Sans autorisation écrite préalable de l'auteur, il est interdit :
-a) sauf l'ajout de sources prévu à l'article 2, de modifier, adapter, traduire ou corriger le Logiciel, ou d'en créer une oeuvre dérivée ;
+a) sauf les ajouts prévus à l'article 2, de modifier, adapter, traduire ou corriger le Logiciel, ou d'en créer une oeuvre dérivée ;
 b) de le redistribuer, publier, héberger, partager ou mettre à disposition, modifié ou non ;
 c) de le vendre, louer, sous-licencier ou exploiter commercialement, ou de l'intégrer à un autre produit ou service ;
 d) d'en reprendre tout ou partie dans un autre programme ;
@@ -57,7 +65,8 @@ violation de la présente licence.
 
 8. FIN DE LA LICENCE
 Toute violation met fin immédiatement et sans préavis à vos droits. Vous devez alors cesser d'utiliser le Logiciel
-et détruire vos copies. L'auteur peut aussi retirer l'accès à l'API. Les articles 3 à 7, 9 et 10 restent applicables.
+et détruire vos copies. L'auteur peut aussi retirer l'accès à l'API. Les articles 3 à 7, 9 et 10, ainsi que la
+cession de contributions prévue à l'article 2, restent applicables.
 
 9. ÉLÉMENTS DE TIERS
 Les dépendances (par exemple les paquets npm et Python) et les données tierces (dont DB-IP Lite, CC BY 4.0)
@@ -68,15 +77,19 @@ Droit suisse, à l'exclusion des règles de conflit de lois. Sous réserve des f
 domicile de l'auteur sont compétents. Si une clause est nulle, les autres restent valables. L'absence de réaction
 de l'auteur à une violation ne vaut pas renonciation.
 
-Contact et demandes d'autorisation : Discord « raphal1998 ».
+Contact et demandes d'autorisation : Discord « raphal1998 », e-mail contact@alpine-makers.ch.
 
 ------------------------------------------------------------------------------------------------------------------
 
-ALPINE-SCRAPE PROPRIETARY LICENSE (summary translation) - All rights reserved.
-You may download and run the unmodified software on your own devices, for lawful purposes only. Without prior
-written permission you may not modify (the only allowed change is adding your own proxy sources to
-proxbypass/http/regular.js and proxbypass/socks/regular.js, for your personal use), redistribute, publish, sell, sublicense or reuse any part of it, remove
-notices, or bypass API keys and quotas. Illegal use is strictly forbidden. The software is provided "as is",
-without any warranty; to the extent permitted by law the author accepts no liability, and you indemnify the author
-against claims arising from your use. Any breach ends the license immediately. Third-party components keep their
-own licenses. Swiss law applies.
+ALPINE-SCRAPE PROPRIETARY LICENSE (summary translation) - Version 1.2 - All rights reserved.
+You may download and run the unmodified software on your own devices, for lawful purposes only. For your personal
+use only, you may (a) add your own proxy sources to proxbypass/http/regular.js and proxbypass/socks/regular.js, and
+(b) create your own collection methods as new files placed only inside the proxbypass folder, without changing
+existing files; such personal versions may not be redistributed. If you send the author a contribution (a source,
+a method or any change), you grant the author a worldwide, irrevocable, royalty-free, sublicensable right to use
+and integrate it. Without prior written permission you may not otherwise modify, redistribute, publish, sell,
+sublicense or reuse any part of it, remove notices, or bypass API keys and quotas. Illegal use is strictly
+forbidden. The software is provided "as is", without any warranty; to the extent permitted by law the author
+accepts no liability, and you indemnify the author against claims arising from your use. Any breach ends the
+license immediately. Third-party components keep their own licenses. Swiss law applies.
+Contact: Discord "raphal1998", email contact@alpine-makers.ch.
