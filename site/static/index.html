@@ -1,0 +1,32 @@
+<!doctype html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow">
+  <title>Alpine-scrape · Console</title>
+  <link rel="stylesheet" href="/assets/xterm.css">
+  <link rel="stylesheet" href="/assets/style.css">
+</head>
+<body>
+  <div id="app" hidden>
+    <header class="bar">
+      <div class="brand">ALPINE-SCRAPE</div>
+      <div class="actions">
+        <span class="dot" id="dot" title="arrêté"></span>
+        <button type="button" id="toggle" class="primary">Démarrer</button>
+        <span class="save" id="save-hint" title=""></span>
+      </div>
+    </header>
+
+    <main class="screen"><div id="term"></div></main>
+    <p class="hint">Clique sur « Démarrer », puis tape le numéro d'un outil et Entrée.</p>
+  </div>
+
+  <div id="gate" class="gate" hidden><p id="gate-msg">Chargement…</p></div>
+
+  <script src="/assets/xterm.js"></script>
+  <script src="/assets/xterm-addon-fit.js"></script>
+  <script src="/assets/app.js"></script>
+</body>
+</html>

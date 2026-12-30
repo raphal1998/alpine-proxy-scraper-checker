@@ -1,0 +1,77 @@
+LICENCE PROPRIÉTAIRE ALPINE-SCRAPE
+Version 1.0 - Copyright (c) 2026 Raphal1998. Tous droits réservés.
+(An English version follows. En cas de divergence, le texte français fait foi.)
+
+1. OBJET ET ACCEPTATION
+La présente licence régit le logiciel Alpine-scrape : code source, scripts, fichiers, images et documentation
+(le « Logiciel »). Le Logiciel est mis à disposition, il n'est pas vendu. Le télécharger, le copier ou l'utiliser
+vaut acceptation de toutes les clauses. Si vous ne les acceptez pas, n'utilisez pas le Logiciel et supprimez-le.
+
+2. DROIT ACCORDÉ
+L'auteur accorde un droit personnel, gratuit, non exclusif, non transférable et révocable de télécharger le
+Logiciel et de l'exécuter, sans le modifier, sur vos propres appareils, à des fins licites. Remplir le fichier
+.env, choisir les réglages prévus par les menus et utiliser les listes produites ne sont pas des modifications.
+
+3. INTERDICTIONS
+Sans autorisation écrite préalable de l'auteur, il est interdit :
+a) de modifier, adapter, traduire ou corriger le Logiciel, ou d'en créer une oeuvre dérivée ;
+b) de le redistribuer, publier, héberger, partager ou mettre à disposition, modifié ou non ;
+c) de le vendre, louer, sous-licencier ou exploiter commercialement, ou de l'intégrer à un autre produit ou service ;
+d) d'en reprendre tout ou partie dans un autre programme ;
+e) de retirer ou modifier les mentions de droits d'auteur, la présente licence ou les avertissements ;
+f) d'utiliser le nom « Alpine », « Alpine-scrape » ou « Alpine Proxy » pour désigner un autre produit ;
+g) de contourner les quotas, clés ou limites de l'API Alpine Proxy, ou de partager votre clé.
+Les droits que la loi vous reconnaît impérativement, et que l'on ne peut pas exclure par contrat, sont réservés.
+Sur GitHub, les conditions de GitHub permettent aux autres utilisateurs de consulter et de « forker » un dépôt
+public dans GitHub ; cela n'accorde aucun droit supplémentaire.
+
+4. USAGES ILLÉGAUX INTERDITS
+Il est strictement interdit d'utiliser le Logiciel ou les proxys obtenus pour commettre ou faciliter une
+infraction, notamment : accéder sans droit à un système, un compte ou des données (art. 143 et 143bis du Code
+pénal suisse) ; détériorer des données ou diffuser un logiciel nuisible (art. 144bis CP) ; frauder ; envoyer du
+spam ; mener une attaque, y compris par déni de service ; harceler ; contourner un blocage, un anti-robot ou les
+conditions d'un site ; faire passer du trafic par une machine sans l'autorisation de son propriétaire ; dissimuler
+une infraction. Les lois du pays de l'utilisateur s'appliquent en plus. Cette liste n'est pas limitative.
+
+5. ABSENCE DE GARANTIE
+Le Logiciel est fourni « tel quel » et « selon disponibilité », sans aucune garantie, expresse ou implicite :
+fonctionnement, absence d'erreur ou d'interruption, adéquation à un besoin, exactitude, fraîcheur, légalité ou
+sécurité des listes et des proxys. Les proxys publics appartiennent à des tiers inconnus, qui peuvent observer
+ou modifier le trafic. Les sources et services tiers ne sont ni contrôlés ni garantis par l'auteur.
+
+6. LIMITATION DE RESPONSABILITÉ
+Dans toute la mesure permise par la loi, l'auteur ne répond d'aucun dommage direct ou indirect, perte de données,
+de gain ou de réputation, blocage d'adresse IP, sanction, poursuite ou réclamation de tiers liés au Logiciel, à
+son usage ou à l'impossibilité de l'utiliser, même s'il a été averti de cette possibilité. Restent réservées les
+responsabilités que la loi ne permet pas d'exclure, en particulier en cas de dol ou de faute grave (art. 100 du
+Code des obligations suisse).
+
+7. RESPONSABILITÉ DE L'UTILISATEUR ET INDEMNISATION
+Vous êtes seul responsable de votre usage du Logiciel et du respect des lois. Vous vous engagez à tenir l'auteur
+indemne de toute réclamation, poursuite, amende ou frais (y compris de défense) résultant de votre usage ou d'une
+violation de la présente licence.
+
+8. FIN DE LA LICENCE
+Toute violation met fin immédiatement et sans préavis à vos droits. Vous devez alors cesser d'utiliser le Logiciel
+et détruire vos copies. L'auteur peut aussi retirer l'accès à l'API. Les articles 3 à 7, 9 et 10 restent applicables.
+
+9. ÉLÉMENTS DE TIERS
+Les dépendances (par exemple les paquets npm et Python) et les données tierces (dont DB-IP Lite, CC BY 4.0)
+restent soumises à leurs propres licences, qui priment pour ces éléments.
+
+10. DROIT APPLICABLE ET FOR
+Droit suisse, à l'exclusion des règles de conflit de lois. Sous réserve des fors impératifs, les tribunaux du
+domicile de l'auteur sont compétents. Si une clause est nulle, les autres restent valables. L'absence de réaction
+de l'auteur à une violation ne vaut pas renonciation.
+
+Contact et demandes d'autorisation : Discord « raphal1998 ».
+
+------------------------------------------------------------------------------------------------------------------
+
+ALPINE-SCRAPE PROPRIETARY LICENSE (summary translation) - All rights reserved.
+You may download and run the unmodified software on your own devices, for lawful purposes only. Without prior
+written permission you may not modify, redistribute, publish, sell, sublicense or reuse any part of it, remove
+notices, or bypass API keys and quotas. Illegal use is strictly forbidden. The software is provided "as is",
+without any warranty; to the extent permitted by law the author accepts no liability, and you indemnify the author
+against claims arising from your use. Any breach ends the license immediately. Third-party components keep their
+own licenses. Swiss law applies.

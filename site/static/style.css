@@ -1,0 +1,62 @@
+/* Alpine-scrape — console web plein écran (menu index.js). */
+:root {
+  --bg: #0b0e14;
+  --panel: #11161f;
+  --line: #1e2633;
+  --text: #e6edf3;
+  --muted: #8b97a7;
+  --accent: #818cf8;
+  --pink: #f472b6;
+  --green: #34d399;
+  --red: #f87171;
+}
+* { box-sizing: border-box; }
+html, body { height: 100%; margin: 0; }
+body {
+  background: var(--bg);
+  color: var(--text);
+  font: 14px/1.4 -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+  overflow: hidden;
+}
+
+#app { display: flex; flex-direction: column; height: 100vh; }
+
+.bar {
+  display: flex; align-items: center; gap: 18px;
+  padding: 10px 16px; background: var(--panel);
+  border-bottom: 1px solid var(--line); flex: 0 0 auto;
+}
+.brand {
+  font-weight: 800; letter-spacing: 2px; font-size: 13px;
+  background: linear-gradient(90deg, #38bdf8, #818cf8, #c084fc, #f472b6);
+  -webkit-background-clip: text; background-clip: text; color: transparent;
+}
+.actions { margin-left: auto; display: flex; align-items: center; gap: 12px; }
+.dot { width: 10px; height: 10px; border-radius: 50%; background: #475569; box-shadow: 0 0 0 3px rgba(71,85,105,.18); }
+.dot.on { background: var(--green); box-shadow: 0 0 0 3px rgba(52,211,153,.2); }
+.dot.err { background: var(--red); box-shadow: 0 0 0 3px rgba(248,113,113,.2); }
+
+button { font: inherit; cursor: pointer; }
+.primary {
+  appearance: none; border: 0; border-radius: 8px; padding: 7px 16px; font-weight: 700;
+  background: var(--accent); color: #0b0e14;
+}
+.primary.stop { background: var(--red); color: #1a0d0d; }
+.save { color: var(--muted); font-size: 12px; max-width: 240px; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+
+.screen { flex: 1 1 auto; min-height: 0; padding: 8px 10px 0; }
+#term { width: 100%; height: 100%; }
+.xterm { height: 100%; }
+.xterm-viewport::-webkit-scrollbar { width: 10px; }
+.xterm-viewport::-webkit-scrollbar-thumb { background: #243041; border-radius: 6px; }
+
+.hint { margin: 0; padding: 6px 16px 10px; color: var(--muted); font-size: 12px; flex: 0 0 auto; }
+
+.gate { display: flex; align-items: center; justify-content: center; height: 100vh; }
+.gate p { color: var(--muted); }
+
+@media (max-width: 720px) {
+  .bar { flex-wrap: wrap; gap: 10px; }
+  .actions { width: 100%; }
+  .save { display: none; }
+}

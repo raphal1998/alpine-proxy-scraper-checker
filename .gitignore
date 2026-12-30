@@ -1,0 +1,17 @@
+# Dépendances (réinstallées par les .bat)
+node_modules/
+__pycache__/
+
+# Clés API des filtres : copier .env.example vers .env
+.env
+
+# Listes, journaux et données produits à l'usage
+*.txt
+!site/requirements.txt
+*.log
+ipdata/
+
+# Fichier du site en cours d'exécution
+site/.server.json
+
+index_reglages.json
