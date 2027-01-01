@@ -1,5 +1,19 @@
 # Alpine-scrape
 
+> ## 🎁 The first 100 subscribers keep their price
+>
+> **Your subscription price will not go up**, even as the service keeps growing. Every day we work on it: new sources are
+> added, more proxies of every type are scraped, and more verified proxies are made available. To thank the first 100
+> customers for backing the project early, their price stays the same, even when the scraped and verified lists become
+> much bigger.
+
+> ## 🎁 Les 100 premiers abonnés gardent leur prix
+>
+> **Le prix de ton abonnement n'augmentera pas**, même quand le service grandira. Nous y travaillons chaque jour : de
+> nouvelles sources sont ajoutées, davantage de proxys de tous types sont collectés, et de plus en plus de proxys
+> vérifiés sont mis à disposition. Pour remercier les 100 premiers clients d'avoir contribué dès le début, leur prix ne
+> bougera pas, même quand les listes (scrapées et vérifiées) seront bien plus grandes.
+
 **[English](#english)** · **[Français](#français)**
 
 # English
@@ -178,6 +192,24 @@ simultaneous connections, countries. The settings are remembered.
 The checkers can read all three formats.
 
 ## Screenshots
+
+### Website and API Panel
+
+**50 free verified proxies per type** on the home page:
+
+![Free proxies](docs/img/site-gratuits.jpg)
+
+**Panel API** :
+
+![Panel API](docs/img/panel-api.jpg)
+
+**Map of unverified proxies**, country by country:
+
+![Map of unverified proxies](docs/img/panel-carte.jpg)
+
+**Verified proxies** (check), sorted by response time:
+
+![Verified proxies](docs/img/panel-verifies.jpg)
 
 ### Application (command window)
 
@@ -504,6 +536,24 @@ sortie, délais, nombre de connexions simultanées, pays. Les réglages sont mé
 Les checkers relisent les trois formats.
 
 ## Aperçu / Screenshots
+
+### Site et Panel API
+
+**50 proxys vérifiés offerts par type** sur la page d’accueil :
+
+![Proxys offerts](docs/img/site-gratuits.jpg)
+
+**Panel API** :
+
+![Panel API](docs/img/panel-api.jpg)
+
+**Carte des proxys non vérifiés**, pays par pays :
+
+![Carte des proxys non vérifiés](docs/img/panel-carte.jpg)
+
+**Proxys vérifiés** (check), classés par temps de réponse :
+
+![Proxys vérifiés](docs/img/panel-verifies.jpg)
 
 ### Application (fenêtre de commande)
 
