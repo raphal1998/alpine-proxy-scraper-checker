@@ -8,6 +8,7 @@ __pycache__/
 # Listes, journaux et données produits à l'usage
 *.txt
 !site/requirements.txt
+!free-proxy/*.txt
 *.log
 ipdata/
 
