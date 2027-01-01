@@ -34,13 +34,13 @@ command window or in a browser, on your own PC (Windows). The program's menus an
 | Scraped HTTP/S proxies | 1,022,456 |
 | Scraped SOCKS4 proxies | 480,907 |
 | Scraped SOCKS5 proxies | 564,016 |
-| Sources scraped | 293 (+9 today, +9 this week) |
+| Sources scraped | 294 (+10 today, +10 this week) |
 | Excellent reputation | 55.6% |
 | Different networks (ASN) | 24,437 |
 | Different countries | 226 |
 | Output formats | 3 |
 | Last scrape | 2027-01-01 17:35 UTC |
-| Last check | 2027-01-01 17:49 UTC |
+| Last check | 2027-01-01 18:13 UTC |
 <!-- chiffres:en -->
 
 ## Contents
@@ -393,13 +393,13 @@ filtrer et les classer. Il s'utilise dans une fenêtre de commande ou dans un na
 | Proxys HTTP/S scrapés | 1 022 456 |
 | Proxys SOCKS4 scrapés | 480 907 |
 | Proxys SOCKS5 scrapés | 564 016 |
-| Sources collectées | 293 (+9 aujourd’hui, +9 cette semaine) |
+| Sources collectées | 294 (+10 aujourd’hui, +10 cette semaine) |
 | Réputation excellente | 55,6 % |
 | Réseaux (ASN) différents | 24 437 |
 | Pays différents | 226 |
 | Formats de sortie | 3 |
 | Dernier scrap | 2027-01-01 17:35 UTC |
-| Dernier check | 2027-01-01 17:49 UTC |
+| Dernier check | 2027-01-01 18:13 UTC |
 <!-- chiffres:fr -->
 
 ## Sommaire
