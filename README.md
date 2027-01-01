@@ -125,17 +125,20 @@ checker to keep the ones that work. Each list you receive is limited by your pla
 
 ![The plans](docs/img/site-offres.jpg)
 
-| Plan | Requests per hour | Methods | Lines per list | Verified proxies | Price |
+| Plan | Requests per hour (all methods) | Methods | Lines per list | Verified proxies (check) | Price |
 |---|---|---|---|---|---|
-| Free | 10 | 45 | 150'000 | no | free |
-| Premium | 60 | 96 | 350'000 | no | 10 CHF / month |
-| VIP | 120 | 96 | 500'000 | no | 15 CHF / month |
-| VIP+ | 300 | 96 | 700'000 | no | 25 CHF / month |
-| Titan | 600 | 96 | unlimited | yes (3, 5, 10 and 15 s) | 40 CHF / month |
+| Free | 10 | 45 | 50'000 | no | free |
+| Premium | 60 | 96 | 150'000 | no | €5 / month |
+| VIP | 120 | 96 | 300'000 | no | €10 / month |
+| VIP+ | 300 | 96 | 600'000 | no | €20 / month |
+| Titan | 600 | 96 | unlimited | **yes** (3, 5, 10 and 15 s) | €30 / month |
+
+**New on the website: the check.** Our servers now test the proxies. Titan includes the verified lists (HTTP, HTTPS,
+SOCKS4, SOCKS5, sorted by response time) in the API Panel, and the home page offers up to 50 verified proxies per type for
+free, also copied to the [free-proxy](free-proxy) folder of this repository after each check.
 
 Paid plans last 30 days, do not renew automatically and are paid in crypto from your account. On the free plan, `nexus`
-is served in a reduced version. The "verified proxies" are lists checked by our servers, available on the website. The
-current terms are on <https://proxy.alpine-makers.ch>.
+is served in a reduced version. The current terms are on <https://proxy.alpine-makers.ch>.
 
 ## The methods
 
@@ -469,17 +472,20 @@ nombre de lignes de ton offre.
 
 ![Les offres](docs/img/site-offres.jpg)
 
-| Offre | Requêtes par heure | Méthodes | Lignes par liste | Proxys vérifiés | Prix |
+| Offre | Requêtes par heure (toutes méthodes) | Méthodes | Lignes par liste | Proxys vérifiés (check) | Prix |
 |---|---|---|---|---|---|
-| Free | 10 | 45 | 150'000 | non | gratuit |
-| Premium | 60 | 96 | 350'000 | non | 10 CHF / mois |
-| VIP | 120 | 96 | 500'000 | non | 15 CHF / mois |
-| VIP+ | 300 | 96 | 700'000 | non | 25 CHF / mois |
-| Titan | 600 | 96 | sans limite | oui (3, 5, 10 et 15 s) | 40 CHF / mois |
+| Free | 10 | 45 | 50'000 | non | gratuit |
+| Premium | 60 | 96 | 150'000 | non | 5 € / mois |
+| VIP | 120 | 96 | 300'000 | non | 10 € / mois |
+| VIP+ | 300 | 96 | 600'000 | non | 20 € / mois |
+| Titan | 600 | 96 | sans limite | **oui** (3, 5, 10 et 15 s) | 30 € / mois |
+
+**Nouveau sur le site : le check.** Nos serveurs testent désormais les proxys. L'offre Titan donne les listes vérifiées
+(HTTP, HTTPS, SOCKS4, SOCKS5, classées par temps de réponse) dans le Panel API, et la page d'accueil offre jusqu'à 50
+proxys vérifiés par type, recopiés aussi dans le dossier [free-proxy](free-proxy) de ce dépôt après chaque check.
 
 Les offres payantes durent 30 jours, sans renouvellement automatique, et se règlent en crypto depuis ton compte. En
-offre gratuite, `nexus` est servie en version réduite. Les « proxys vérifiés » sont des listes testées par nos serveurs,
-disponibles sur le site. Les conditions à jour sont sur <https://proxy.alpine-makers.ch>.
+offre gratuite, `nexus` est servie en version réduite. Les conditions à jour sont sur <https://proxy.alpine-makers.ch>.
 
 ## Les méthodes
 
