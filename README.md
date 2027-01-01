@@ -25,6 +25,24 @@ command window or in a browser, on your own PC (Windows). The program's menus an
 
 ![The Alpine Proxy website](docs/img/site-accueil.jpg)
 
+<!-- chiffres:en -->
+**Right now on [proxy.alpine-makers.ch](https://proxy.alpine-makers.ch)**
+
+| | |
+|---|---:|
+| Unique addresses, all types | 1,112,041 |
+| Scraped HTTP/S proxies | 1,022,456 |
+| Scraped SOCKS4 proxies | 480,907 |
+| Scraped SOCKS5 proxies | 564,016 |
+| Sources scraped | 293 (+9 today, +9 this week) |
+| Excellent reputation | 55.6% |
+| Different networks (ASN) | 24,437 |
+| Different countries | 226 |
+| Output formats | 3 |
+| Last scrape | 2027-01-01 17:35 UTC |
+| Last check | 2027-01-01 17:49 UTC |
+<!-- chiffres:en -->
+
 ## Contents
 
 - [How it works](#how-it-works)
@@ -365,6 +383,24 @@ Un outil **gratuit** pour récupérer des listes de proxys publics (HTTP, HTTPS,
 filtrer et les classer. Il s'utilise dans une fenêtre de commande ou dans un navigateur, et tourne sur ton PC (Windows).
 
 ![Le site Alpine Proxy](docs/img/site-accueil.jpg)
+
+<!-- chiffres:fr -->
+**En ce moment sur [proxy.alpine-makers.ch](https://proxy.alpine-makers.ch)**
+
+| | |
+|---|---:|
+| Adresses uniques, tous types | 1 112 041 |
+| Proxys HTTP/S scrapés | 1 022 456 |
+| Proxys SOCKS4 scrapés | 480 907 |
+| Proxys SOCKS5 scrapés | 564 016 |
+| Sources collectées | 293 (+9 aujourd’hui, +9 cette semaine) |
+| Réputation excellente | 55,6 % |
+| Réseaux (ASN) différents | 24 437 |
+| Pays différents | 226 |
+| Formats de sortie | 3 |
+| Dernier scrap | 2027-01-01 17:35 UTC |
+| Dernier check | 2027-01-01 17:49 UTC |
+<!-- chiffres:fr -->
 
 ## Sommaire
 
