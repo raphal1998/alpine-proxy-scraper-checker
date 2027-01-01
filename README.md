@@ -14,8 +14,6 @@
 > vérifiés sont mis à disposition. Pour remercier les 100 premiers clients d'avoir contribué dès le début, leur prix ne
 > bougera pas, même quand les listes (scrapées et vérifiées) seront bien plus grandes.
 
-<!-- sources -->**294 sources** scraped, updated 2027-01-01 · **294 sources** collectées<!-- /sources -->
-
 **[English](#english)** · **[Français](#français)**
 
 # English
