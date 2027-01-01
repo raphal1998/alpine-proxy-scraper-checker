@@ -28,19 +28,19 @@ command window or in a browser, on your own PC (Windows). The website and the AP
 
 | | |
 |---|---:|
-| Unique addresses, all types | 1,272,962 (+687,917 today, +687,917 this week) |
-| Scraped HTTP/S proxies | 1,180,447 (+665,511 today, +665,511 this week) |
-| Scraped SOCKS4 proxies | 628,704 (+200,670 today, +200,670 this week) |
-| Scraped SOCKS5 proxies | 726,531 (+246,636 today, +246,636 this week) |
+| Unique addresses, all types | 1,274,935 (+689,890 today, +689,890 this week) |
+| Scraped HTTP/S proxies | 1,182,450 (+667,514 today, +667,514 this week) |
+| Scraped SOCKS4 proxies | 628,718 (+200,684 today, +200,684 this week) |
+| Scraped SOCKS5 proxies | 726,548 (+246,653 today, +246,653 this week) |
 | Sources scraped | 298 (+14 today, +14 this week) |
 | Sources checked | 280 today, 280 this week |
 | Sources rejected | 269 today, 269 this week |
 | Excellent reputation | 55.6% |
 | Good reputation | 44.2% |
-| Different networks (ASN) | 25,517 |
+| Different networks (ASN) | 25,516 |
 | Different countries | 226 |
 | Output formats | 3 |
-| Last scrape | 1 Jan 2027, 22:08 |
+| Last scrape | 1 Jan 2027, 22:09 |
 | Last check | 1 Jan 2027, 21:16 |
 <!-- chiffres:en -->
 
@@ -385,19 +385,19 @@ Le site et la documentation de l'API sont disponibles en français et en anglais
 
 | | |
 |---|---:|
-| Adresses uniques, tous types | 1 272 962 (+687 917 aujourd’hui, +687 917 cette semaine) |
-| Proxys HTTP/S scrapés | 1 180 447 (+665 511 aujourd’hui, +665 511 cette semaine) |
-| Proxys SOCKS4 scrapés | 628 704 (+200 670 aujourd’hui, +200 670 cette semaine) |
-| Proxys SOCKS5 scrapés | 726 531 (+246 636 aujourd’hui, +246 636 cette semaine) |
+| Adresses uniques, tous types | 1 274 935 (+689 890 aujourd’hui, +689 890 cette semaine) |
+| Proxys HTTP/S scrapés | 1 182 450 (+667 514 aujourd’hui, +667 514 cette semaine) |
+| Proxys SOCKS4 scrapés | 628 718 (+200 684 aujourd’hui, +200 684 cette semaine) |
+| Proxys SOCKS5 scrapés | 726 548 (+246 653 aujourd’hui, +246 653 cette semaine) |
 | Sources collectées | 298 (+14 aujourd’hui, +14 cette semaine) |
 | Sources vérifiées | 280 aujourd’hui, 280 cette semaine |
 | Sources refusées | 269 aujourd’hui, 269 cette semaine |
 | Réputation excellente | 55,6 % |
 | Bonne réputation | 44,2 % |
-| Réseaux (ASN) différents | 25 517 |
+| Réseaux (ASN) différents | 25 516 |
 | Pays différents | 226 |
 | Formats de sortie | 3 |
-| Dernier scrap | 01.01.2027 à 22:08 |
+| Dernier scrap | 01.01.2027 à 22:09 |
 | Dernier check | 01.01.2027 à 21:16 |
 <!-- chiffres:fr -->
 
