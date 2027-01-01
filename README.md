@@ -28,10 +28,10 @@ command window or in a browser, on your own PC (Windows). The website and the AP
 
 | | |
 |---|---:|
-| Unique addresses, all types | 1,112,041 (+0 today, +0 this week) |
-| Scraped HTTP/S proxies | 1,022,456 (+0 today, +0 this week) |
-| Scraped SOCKS4 proxies | 480,907 (+0 today, +0 this week) |
-| Scraped SOCKS5 proxies | 564,016 (+0 today, +0 this week) |
+| Unique addresses, all types | 1,112,041 (+526,996 today, +526,996 this week) |
+| Scraped HTTP/S proxies | 1,022,456 (+507,520 today, +507,520 this week) |
+| Scraped SOCKS4 proxies | 480,907 (+52,873 today, +52,873 this week) |
+| Scraped SOCKS5 proxies | 564,016 (+84,121 today, +84,121 this week) |
 | Sources scraped | 295 (+11 today, +11 this week) |
 | Excellent reputation | 55.6% |
 | Good reputation | 44.2% |
@@ -39,7 +39,7 @@ command window or in a browser, on your own PC (Windows). The website and the AP
 | Different countries | 226 |
 | Output formats | 3 |
 | Last scrape | 2027-01-01 17:35 UTC |
-| Last check | 2027-01-01 18:13 UTC |
+| Last check | 2027-01-01 18:35 UTC |
 <!-- chiffres:en -->
 
 ## Contents
@@ -390,10 +390,10 @@ Le site et la documentation de l'API sont disponibles en français et en anglais
 
 | | |
 |---|---:|
-| Adresses uniques, tous types | 1 112 041 (+0 aujourd’hui, +0 cette semaine) |
-| Proxys HTTP/S scrapés | 1 022 456 (+0 aujourd’hui, +0 cette semaine) |
-| Proxys SOCKS4 scrapés | 480 907 (+0 aujourd’hui, +0 cette semaine) |
-| Proxys SOCKS5 scrapés | 564 016 (+0 aujourd’hui, +0 cette semaine) |
+| Adresses uniques, tous types | 1 112 041 (+526 996 aujourd’hui, +526 996 cette semaine) |
+| Proxys HTTP/S scrapés | 1 022 456 (+507 520 aujourd’hui, +507 520 cette semaine) |
+| Proxys SOCKS4 scrapés | 480 907 (+52 873 aujourd’hui, +52 873 cette semaine) |
+| Proxys SOCKS5 scrapés | 564 016 (+84 121 aujourd’hui, +84 121 cette semaine) |
 | Sources collectées | 295 (+11 aujourd’hui, +11 cette semaine) |
 | Réputation excellente | 55,6 % |
 | Bonne réputation | 44,2 % |
@@ -401,7 +401,7 @@ Le site et la documentation de l'API sont disponibles en français et en anglais
 | Pays différents | 226 |
 | Formats de sortie | 3 |
 | Dernier scrap | 2027-01-01 17:35 UTC |
-| Dernier check | 2027-01-01 18:13 UTC |
+| Dernier check | 2027-01-01 18:35 UTC |
 <!-- chiffres:fr -->
 
 ## Sommaire
