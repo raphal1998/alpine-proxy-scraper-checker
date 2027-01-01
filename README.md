@@ -28,11 +28,11 @@ command window or in a browser, on your own PC (Windows). The website and the AP
 
 | | |
 |---|---:|
-| Unique addresses, all types | 1,112,041 |
-| Scraped HTTP/S proxies | 1,022,456 |
-| Scraped SOCKS4 proxies | 480,907 |
-| Scraped SOCKS5 proxies | 564,016 |
-| Sources scraped | 294 (+10 today, +10 this week) |
+| Unique addresses, all types | 1,112,041 (+0 today, +0 this week) |
+| Scraped HTTP/S proxies | 1,022,456 (+0 today, +0 this week) |
+| Scraped SOCKS4 proxies | 480,907 (+0 today, +0 this week) |
+| Scraped SOCKS5 proxies | 564,016 (+0 today, +0 this week) |
+| Sources scraped | 295 (+11 today, +11 this week) |
 | Excellent reputation | 55.6% |
 | Good reputation | 44.2% |
 | Different networks (ASN) | 24,437 |
@@ -390,11 +390,11 @@ Le site et la documentation de l'API sont disponibles en français et en anglais
 
 | | |
 |---|---:|
-| Adresses uniques, tous types | 1 112 041 |
-| Proxys HTTP/S scrapés | 1 022 456 |
-| Proxys SOCKS4 scrapés | 480 907 |
-| Proxys SOCKS5 scrapés | 564 016 |
-| Sources collectées | 294 (+10 aujourd’hui, +10 cette semaine) |
+| Adresses uniques, tous types | 1 112 041 (+0 aujourd’hui, +0 cette semaine) |
+| Proxys HTTP/S scrapés | 1 022 456 (+0 aujourd’hui, +0 cette semaine) |
+| Proxys SOCKS4 scrapés | 480 907 (+0 aujourd’hui, +0 cette semaine) |
+| Proxys SOCKS5 scrapés | 564 016 (+0 aujourd’hui, +0 cette semaine) |
+| Sources collectées | 295 (+11 aujourd’hui, +11 cette semaine) |
 | Réputation excellente | 55,6 % |
 | Bonne réputation | 44,2 % |
 | Réseaux (ASN) différents | 24 437 |
