@@ -129,18 +129,11 @@ From the command line: `npm install`, then `node index.js` (menu) or `node main.
 
 ## How many proxies?
 
-Figures from 30.12.2026, **275 sources** collected, **without duplicates**, all methods combined:
+Today's figures are in the [table at the top](#english), updated automatically, and on the website's home page.
 
-| Type | Proxies |
-|---|---|
-| HTTP / HTTPS | **509'614** |
-| SOCKS4 | **427'842** |
-| SOCKS5 | **478'869** |
-| Distinct addresses, all types combined | **585'045** |
+The same address can be in several lists, so the three types do not add up. These proxies are **collected, not checked**:
+many do not answer. Run a checker to keep the ones that work. Each list you receive is limited by your plan's number of lines.
 
-These numbers change with every collection; today's figures are on the website's home page. The same address can be in
-several lists, so the three types do not add up. These proxies are **collected, not checked**: many do not answer. Run a
-checker to keep the ones that work. Each list you receive is limited by your plan's number of lines.
 
 ## Plans
 
@@ -494,19 +487,13 @@ En ligne de commande : `npm install`, puis `node index.js` (menu) ou `node main.
 
 ## Combien de proxys ?
 
-Relevé du 30.12.2026, **275 sources** collectées, **sans doublon**, toutes méthodes réunies :
+Les chiffres du jour sont dans le [tableau en haut de la partie française](#français), mis à jour automatiquement, et sur la
+page d'accueil du site.
 
-| Type | Proxys |
-|---|---|
-| HTTP / HTTPS | **509'614** |
-| SOCKS4 | **427'842** |
-| SOCKS5 | **478'869** |
-| Adresses différentes, tous types réunis | **585'045** |
+Une même adresse peut être dans plusieurs listes, les trois types ne s'additionnent donc pas. Ce sont des proxys
+**collectés, pas testés** : beaucoup ne répondent pas. Lance un checker pour garder ceux qui fonctionnent. Chaque liste reçue
+est limitée par le nombre de lignes de ton offre.
 
-Ces nombres changent à chaque collecte ; les chiffres du jour sont sur la page d'accueil du site. Une même adresse peut
-être dans plusieurs listes, les trois types ne s'additionnent donc pas. Ce sont des proxys **collectés, pas testés** :
-beaucoup ne répondent pas. Lance un checker pour garder ceux qui fonctionnent. Chaque liste reçue est limitée par le
-nombre de lignes de ton offre.
 
 ## Offres
 
