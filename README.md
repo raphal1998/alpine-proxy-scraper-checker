@@ -28,13 +28,13 @@ command window or in a browser, on your own PC (Windows). The website and the AP
 
 | | |
 |---|---:|
-| Unique addresses, all types | 1,273,405 (+688,360 today, +688,360 this week) |
-| Scraped HTTP/S proxies | 1,180,578 (+665,642 today, +665,642 this week) |
-| Scraped SOCKS4 proxies | 627,991 (+199,957 today, +199,957 this week) |
-| Scraped SOCKS5 proxies | 729,334 (+249,439 today, +249,439 this week) |
-| Sources scraped | 303 (+19 today, +19 this week) |
-| Sources checked | 587 today, 587 this week |
-| Sources rejected | 561 today, 561 this week |
+| Unique addresses, all types | 1,273,405 (+0 today, +688,360 this week) |
+| Scraped HTTP/S proxies | 1,180,578 (+0 today, +665,642 this week) |
+| Scraped SOCKS4 proxies | 627,991 (+0 today, +199,957 this week) |
+| Scraped SOCKS5 proxies | 729,334 (+0 today, +249,439 this week) |
+| Sources scraped | 303 (+0 today, +19 this week) |
+| Sources checked | 0 today, 600 this week |
+| Sources rejected | 0 today, 574 this week |
 | Excellent reputation | 55.6% |
 | Good reputation | 44.2% |
 | Different networks (ASN) | 25,521 |
@@ -385,13 +385,13 @@ Le site et la documentation de l'API sont disponibles en français et en anglais
 
 | | |
 |---|---:|
-| Adresses uniques, tous types | 1 273 405 (+688 360 aujourd’hui, +688 360 cette semaine) |
-| Proxys HTTP/S scrapés | 1 180 578 (+665 642 aujourd’hui, +665 642 cette semaine) |
-| Proxys SOCKS4 scrapés | 627 991 (+199 957 aujourd’hui, +199 957 cette semaine) |
-| Proxys SOCKS5 scrapés | 729 334 (+249 439 aujourd’hui, +249 439 cette semaine) |
-| Sources collectées | 303 (+19 aujourd’hui, +19 cette semaine) |
-| Sources vérifiées | 587 aujourd’hui, 587 cette semaine |
-| Sources refusées | 561 aujourd’hui, 561 cette semaine |
+| Adresses uniques, tous types | 1 273 405 (+0 aujourd’hui, +688 360 cette semaine) |
+| Proxys HTTP/S scrapés | 1 180 578 (+0 aujourd’hui, +665 642 cette semaine) |
+| Proxys SOCKS4 scrapés | 627 991 (+0 aujourd’hui, +199 957 cette semaine) |
+| Proxys SOCKS5 scrapés | 729 334 (+0 aujourd’hui, +249 439 cette semaine) |
+| Sources collectées | 303 (+0 aujourd’hui, +19 cette semaine) |
+| Sources vérifiées | 0 aujourd’hui, 600 cette semaine |
+| Sources refusées | 0 aujourd’hui, 574 cette semaine |
 | Réputation excellente | 55,6 % |
 | Bonne réputation | 44,2 % |
 | Réseaux (ASN) différents | 25 521 |
