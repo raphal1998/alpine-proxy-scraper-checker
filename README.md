@@ -19,7 +19,7 @@
 # English
 
 A **free** tool to fetch public proxy lists (HTTP, HTTPS, SOCKS4, SOCKS5), check, filter and rank them. It runs in a
-command window or in a browser, on your own PC (Windows). The program's menus and the API documentation are in French.
+command window or in a browser, on your own PC (Windows). The website and the API documentation are available in English and French; the program's own menus are in French.
 
 ![The Alpine Proxy website](docs/img/site-accueil.jpg)
 
@@ -380,6 +380,8 @@ If you like the project, a star on GitHub is appreciated. It is never asked for 
 
 Un outil **gratuit** pour récupérer des listes de proxys publics (HTTP, HTTPS, SOCKS4, SOCKS5), les tester, les
 filtrer et les classer. Il s'utilise dans une fenêtre de commande ou dans un navigateur, et tourne sur ton PC (Windows).
+
+Le site et la documentation de l'API sont disponibles en français et en anglais ; les menus du programme sont en français.
 
 ![Le site Alpine Proxy](docs/img/site-accueil.jpg)
 
