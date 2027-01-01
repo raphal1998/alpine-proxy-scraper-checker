@@ -36,6 +36,7 @@ command window or in a browser, on your own PC (Windows). The program's menus an
 | Scraped SOCKS5 proxies | 564,016 |
 | Sources scraped | 294 (+10 today, +10 this week) |
 | Excellent reputation | 55.6% |
+| Good reputation | 44.2% |
 | Different networks (ASN) | 24,437 |
 | Different countries | 226 |
 | Output formats | 3 |
@@ -395,6 +396,7 @@ filtrer et les classer. Il s'utilise dans une fenêtre de commande ou dans un na
 | Proxys SOCKS5 scrapés | 564 016 |
 | Sources collectées | 294 (+10 aujourd’hui, +10 cette semaine) |
 | Réputation excellente | 55,6 % |
+| Bonne réputation | 44,2 % |
 | Réseaux (ASN) différents | 24 437 |
 | Pays différents | 226 |
 | Formats de sortie | 3 |
