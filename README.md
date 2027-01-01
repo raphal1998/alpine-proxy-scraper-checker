@@ -41,7 +41,7 @@ command window or in a browser, on your own PC (Windows). The website and the AP
 | Different countries | 226 |
 | Output formats | 3 |
 | Last scrape | 1 Jan 2027, 22:09 |
-| Last check | 1 Jan 2027, 22:57 |
+| Last check | 1 Jan 2027, 23:08 |
 <!-- chiffres:en -->
 
 ## Contents
@@ -398,7 +398,7 @@ Le site et la documentation de l'API sont disponibles en français et en anglais
 | Pays différents | 226 |
 | Formats de sortie | 3 |
 | Dernier scrap | 01.01.2027 à 22:09 |
-| Dernier check | 01.01.2027 à 22:57 |
+| Dernier check | 01.01.2027 à 23:08 |
 <!-- chiffres:fr -->
 
 ## Sommaire
