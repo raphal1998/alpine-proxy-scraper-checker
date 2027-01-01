@@ -210,10 +210,6 @@ The checkers can read all three formats.
 
 ![Map of unverified proxies](docs/img/panel-carte.jpg)
 
-**Verified proxies** (check), sorted by response time:
-
-![Verified proxies](docs/img/panel-verifies.jpg)
-
 ### Application (command window)
 
 ![The application menu](docs/img/app-menu.jpg)
@@ -556,10 +552,6 @@ Les checkers relisent les trois formats.
 **Carte des proxys non vérifiés**, pays par pays :
 
 ![Carte des proxys non vérifiés](docs/img/panel-carte.jpg)
-
-**Proxys vérifiés** (check), classés par temps de réponse :
-
-![Proxys vérifiés](docs/img/panel-verifies.jpg)
 
 ### Application (fenêtre de commande)
 
