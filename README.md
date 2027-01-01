@@ -40,8 +40,8 @@ command window or in a browser, on your own PC (Windows). The website and the AP
 | Different networks (ASN) | 25,392 |
 | Different countries | 226 |
 | Output formats | 3 |
-| Last scrape | 2027-01-01 18:45 UTC |
-| Last check | 2027-01-01 18:35 UTC |
+| Last scrape | 1 Jan 2027, 19:45 |
+| Last check | 1 Jan 2027, 19:35 |
 <!-- chiffres:en -->
 
 ## Contents
@@ -397,8 +397,8 @@ Le site et la documentation de l'API sont disponibles en français et en anglais
 | Réseaux (ASN) différents | 25 392 |
 | Pays différents | 226 |
 | Formats de sortie | 3 |
-| Dernier scrap | 2027-01-01 18:45 UTC |
-| Dernier check | 2027-01-01 18:35 UTC |
+| Dernier scrap | 01.01.2027 à 19:45 |
+| Dernier check | 01.01.2027 à 19:35 |
 <!-- chiffres:fr -->
 
 ## Sommaire
