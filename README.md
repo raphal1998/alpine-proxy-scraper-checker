@@ -37,11 +37,11 @@ command window or in a browser, on your own PC (Windows). The website and the AP
 | Sources rejected | 698 today, 1,271 this week |
 | Excellent reputation | 56.0% |
 | Good reputation | 43.8% |
-| Different networks (ASN) | 25,757 |
+| Different networks (ASN) | 25,762 |
 | Different countries | 227 |
 | Output formats | 3 |
 | Last scrape | 2 Jan 2027, 13:31 |
-| Last check | 2 Jan 2027, 12:36 |
+| Last check | 2 Jan 2027, 13:36 |
 <!-- chiffres:en -->
 
 ## Contents
@@ -394,11 +394,11 @@ Le site et la documentation de l'API sont disponibles en français et en anglais
 | Sources refusées | 698 aujourd’hui, 1 271 cette semaine |
 | Réputation excellente | 56,0 % |
 | Bonne réputation | 43,8 % |
-| Réseaux (ASN) différents | 25 757 |
+| Réseaux (ASN) différents | 25 762 |
 | Pays différents | 227 |
 | Formats de sortie | 3 |
 | Dernier scrap | 02.01.2027 à 13:31 |
-| Dernier check | 02.01.2027 à 12:36 |
+| Dernier check | 02.01.2027 à 13:36 |
 <!-- chiffres:fr -->
 
 ## Sommaire
