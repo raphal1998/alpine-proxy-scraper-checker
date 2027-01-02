@@ -62,7 +62,8 @@ class Console:
                     stdout=subprocess.PIPE, stderr=subprocess.STDOUT, bufsize=0, env=env,
                     creationflags=NO_WINDOW)
             except OSError as exc:
-                return False, f"Lancement impossible : {exc}"
+                print(f"[console] Lancement impossible : {exc}", file=sys.stderr)
+                return False, "Lancement impossible : voir les journaux du serveur."
             self._proc = proc
             threading.Thread(target=self._pump, args=(proc,), daemon=True).start()
         return True, ""
