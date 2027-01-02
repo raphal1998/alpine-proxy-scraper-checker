@@ -28,10 +28,10 @@ command window or in a browser, on your own PC (Windows). The website and the AP
 
 | | |
 |---|---:|
-| Unique addresses, all types | 1,344,960 (+71,555 today, +759,915 this week) |
-| Scraped HTTP/S proxies | 1,252,562 (+71,984 today, +737,626 this week) |
-| Scraped SOCKS4 proxies | 630,950 (+2,959 today, +202,916 this week) |
-| Scraped SOCKS5 proxies | 730,579 (+1,245 today, +250,684 this week) |
+| Unique addresses, all types | 1,344,966 (+71,561 today, +759,921 this week) |
+| Scraped HTTP/S proxies | 1,252,573 (+71,995 today, +737,637 this week) |
+| Scraped SOCKS4 proxies | 630,979 (+2,988 today, +202,945 this week) |
+| Scraped SOCKS5 proxies | 730,692 (+1,358 today, +250,797 this week) |
 | Sources scraped | 306 (+5 today, +24 this week) |
 | Sources checked | 750 today, 1,350 this week |
 | Sources rejected | 698 today, 1,271 this week |
@@ -40,7 +40,7 @@ command window or in a browser, on your own PC (Windows). The website and the AP
 | Different networks (ASN) | 25,735 |
 | Different countries | 227 |
 | Output formats | 3 |
-| Last scrape | 2 Jan 2027, 12:59 |
+| Last scrape | 2 Jan 2027, 13:01 |
 | Last check | 2 Jan 2027, 12:36 |
 <!-- chiffres:en -->
 
@@ -385,10 +385,10 @@ Le site et la documentation de l'API sont disponibles en français et en anglais
 
 | | |
 |---|---:|
-| Adresses uniques, tous types | 1 344 960 (+71 555 aujourd’hui, +759 915 cette semaine) |
-| Proxys HTTP/S scrapés | 1 252 562 (+71 984 aujourd’hui, +737 626 cette semaine) |
-| Proxys SOCKS4 scrapés | 630 950 (+2 959 aujourd’hui, +202 916 cette semaine) |
-| Proxys SOCKS5 scrapés | 730 579 (+1 245 aujourd’hui, +250 684 cette semaine) |
+| Adresses uniques, tous types | 1 344 966 (+71 561 aujourd’hui, +759 921 cette semaine) |
+| Proxys HTTP/S scrapés | 1 252 573 (+71 995 aujourd’hui, +737 637 cette semaine) |
+| Proxys SOCKS4 scrapés | 630 979 (+2 988 aujourd’hui, +202 945 cette semaine) |
+| Proxys SOCKS5 scrapés | 730 692 (+1 358 aujourd’hui, +250 797 cette semaine) |
 | Sources collectées | 306 (+5 aujourd’hui, +24 cette semaine) |
 | Sources vérifiées | 750 aujourd’hui, 1 350 cette semaine |
 | Sources refusées | 698 aujourd’hui, 1 271 cette semaine |
@@ -397,7 +397,7 @@ Le site et la documentation de l'API sont disponibles en français et en anglais
 | Réseaux (ASN) différents | 25 735 |
 | Pays différents | 227 |
 | Formats de sortie | 3 |
-| Dernier scrap | 02.01.2027 à 12:59 |
+| Dernier scrap | 02.01.2027 à 13:01 |
 | Dernier check | 02.01.2027 à 12:36 |
 <!-- chiffres:fr -->
 
