@@ -37,7 +37,7 @@ command window or in a browser, on your own PC (Windows). The website and the AP
 | Sources rejected | 474 today, 1,047 this week |
 | Excellent reputation | 50.6% |
 | Good reputation | 49.1% |
-| Different networks (ASN) | 11,679 |
+| Different networks (ASN) | 11,681 |
 | Different countries | 194 |
 | Output formats | 3 |
 | Last scrape | 2 Jan 2027, 06:12 |
@@ -394,7 +394,7 @@ Le site et la documentation de l'API sont disponibles en français et en anglais
 | Sources refusées | 474 aujourd’hui, 1 047 cette semaine |
 | Réputation excellente | 50,6 % |
 | Bonne réputation | 49,1 % |
-| Réseaux (ASN) différents | 11 679 |
+| Réseaux (ASN) différents | 11 681 |
 | Pays différents | 194 |
 | Formats de sortie | 3 |
 | Dernier scrap | 02.01.2027 à 06:12 |
