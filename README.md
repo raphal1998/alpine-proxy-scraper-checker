@@ -28,9 +28,9 @@ command window or in a browser, on your own PC (Windows). The website and the AP
 
 | | |
 |---|---:|
-| Unique addresses, all types | 1,345,574 (+72,169 today, +760,529 this week) |
-| Scraped HTTP/S proxies | 1,253,253 (+72,675 today, +738,317 this week) |
-| Scraped SOCKS4 proxies | 630,948 (+2,957 today, +202,914 this week) |
+| Unique addresses, all types | 1,345,579 (+72,174 today, +760,534 this week) |
+| Scraped HTTP/S proxies | 1,253,255 (+72,677 today, +738,319 this week) |
+| Scraped SOCKS4 proxies | 630,952 (+2,961 today, +202,918 this week) |
 | Scraped SOCKS5 proxies | 730,664 (+1,330 today, +250,769 this week) |
 | Sources scraped | 306 (+5 today, +24 this week) |
 | Sources checked | 750 today, 1,350 this week |
@@ -40,7 +40,7 @@ command window or in a browser, on your own PC (Windows). The website and the AP
 | Different networks (ASN) | 25,760 |
 | Different countries | 227 |
 | Output formats | 3 |
-| Last scrape | 2 Jan 2027, 11:59 |
+| Last scrape | 2 Jan 2027, 12:04 |
 | Last check | 2 Jan 2027, 11:50 |
 <!-- chiffres:en -->
 
@@ -385,9 +385,9 @@ Le site et la documentation de l'API sont disponibles en français et en anglais
 
 | | |
 |---|---:|
-| Adresses uniques, tous types | 1 345 574 (+72 169 aujourd’hui, +760 529 cette semaine) |
-| Proxys HTTP/S scrapés | 1 253 253 (+72 675 aujourd’hui, +738 317 cette semaine) |
-| Proxys SOCKS4 scrapés | 630 948 (+2 957 aujourd’hui, +202 914 cette semaine) |
+| Adresses uniques, tous types | 1 345 579 (+72 174 aujourd’hui, +760 534 cette semaine) |
+| Proxys HTTP/S scrapés | 1 253 255 (+72 677 aujourd’hui, +738 319 cette semaine) |
+| Proxys SOCKS4 scrapés | 630 952 (+2 961 aujourd’hui, +202 918 cette semaine) |
 | Proxys SOCKS5 scrapés | 730 664 (+1 330 aujourd’hui, +250 769 cette semaine) |
 | Sources collectées | 306 (+5 aujourd’hui, +24 cette semaine) |
 | Sources vérifiées | 750 aujourd’hui, 1 350 cette semaine |
@@ -397,7 +397,7 @@ Le site et la documentation de l'API sont disponibles en français et en anglais
 | Réseaux (ASN) différents | 25 760 |
 | Pays différents | 227 |
 | Formats de sortie | 3 |
-| Dernier scrap | 02.01.2027 à 11:59 |
+| Dernier scrap | 02.01.2027 à 12:04 |
 | Dernier check | 02.01.2027 à 11:50 |
 <!-- chiffres:fr -->
 
