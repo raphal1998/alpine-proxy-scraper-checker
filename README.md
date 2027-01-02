@@ -33,8 +33,8 @@ command window or in a browser, on your own PC (Windows). The website and the AP
 | Scraped SOCKS4 proxies | 630,717 (+2,726 today, +202,683 this week) |
 | Scraped SOCKS5 proxies | 730,408 (+1,074 today, +250,513 this week) |
 | Sources scraped | 306 (+5 today, +24 this week) |
-| Sources checked | 694 today, 1,294 this week |
-| Sources rejected | 642 today, 1,215 this week |
+| Sources checked | 750 today, 1,350 this week |
+| Sources rejected | 698 today, 1,271 this week |
 | Excellent reputation | 56.0% |
 | Good reputation | 43.8% |
 | Different networks (ASN) | 25,768 |
@@ -390,8 +390,8 @@ Le site et la documentation de l'API sont disponibles en français et en anglais
 | Proxys SOCKS4 scrapés | 630 717 (+2 726 aujourd’hui, +202 683 cette semaine) |
 | Proxys SOCKS5 scrapés | 730 408 (+1 074 aujourd’hui, +250 513 cette semaine) |
 | Sources collectées | 306 (+5 aujourd’hui, +24 cette semaine) |
-| Sources vérifiées | 694 aujourd’hui, 1 294 cette semaine |
-| Sources refusées | 642 aujourd’hui, 1 215 cette semaine |
+| Sources vérifiées | 750 aujourd’hui, 1 350 cette semaine |
+| Sources refusées | 698 aujourd’hui, 1 271 cette semaine |
 | Réputation excellente | 56,0 % |
 | Bonne réputation | 43,8 % |
 | Réseaux (ASN) différents | 25 768 |
