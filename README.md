@@ -35,10 +35,10 @@ command window or in a browser, on your own PC (Windows). The website and the AP
 | Sources scraped | 304 (+3 today, +22 this week) |
 | Sources checked | 519 today, 1,119 this week |
 | Sources rejected | 474 today, 1,047 this week |
-| Excellent reputation | 51.2% |
-| Good reputation | 48.6% |
-| Different networks (ASN) | 11,681 |
-| Different countries | 194 |
+| Excellent reputation | 55.4% |
+| Good reputation | 44.4% |
+| Different networks (ASN) | 25,595 |
+| Different countries | 226 |
 | Output formats | 3 |
 | Last scrape | 2 Jan 2027, 07:31 |
 | Last check | 2 Jan 2027, 02:47 |
@@ -392,10 +392,10 @@ Le site et la documentation de l'API sont disponibles en français et en anglais
 | Sources collectées | 304 (+3 aujourd’hui, +22 cette semaine) |
 | Sources vérifiées | 519 aujourd’hui, 1 119 cette semaine |
 | Sources refusées | 474 aujourd’hui, 1 047 cette semaine |
-| Réputation excellente | 51,2 % |
-| Bonne réputation | 48,6 % |
-| Réseaux (ASN) différents | 11 681 |
-| Pays différents | 194 |
+| Réputation excellente | 55,4 % |
+| Bonne réputation | 44,4 % |
+| Réseaux (ASN) différents | 25 595 |
+| Pays différents | 226 |
 | Formats de sortie | 3 |
 | Dernier scrap | 02.01.2027 à 07:31 |
 | Dernier check | 02.01.2027 à 02:47 |
