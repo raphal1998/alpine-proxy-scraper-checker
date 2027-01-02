@@ -33,11 +33,11 @@ command window or in a browser, on your own PC (Windows). The website and the AP
 | Scraped SOCKS4 proxies | 630,838 (+2,847 today, +202,804 this week) |
 | Scraped SOCKS5 proxies | 728,275 (-1,059 today, +248,380 this week) |
 | Sources scraped | 306 (+5 today, +24 this week) |
-| Sources checked | 663 today, 1,263 this week |
-| Sources rejected | 613 today, 1,189 this week |
+| Sources checked | 664 today, 1,264 this week |
+| Sources rejected | 613 today, 1,186 this week |
 | Excellent reputation | 55.4% |
 | Good reputation | 44.4% |
-| Different networks (ASN) | 25,595 |
+| Different networks (ASN) | 25,607 |
 | Different countries | 226 |
 | Output formats | 3 |
 | Last scrape | 2 Jan 2027, 09:17 |
@@ -390,11 +390,11 @@ Le site et la documentation de l'API sont disponibles en français et en anglais
 | Proxys SOCKS4 scrapés | 630 838 (+2 847 aujourd’hui, +202 804 cette semaine) |
 | Proxys SOCKS5 scrapés | 728 275 (-1 059 aujourd’hui, +248 380 cette semaine) |
 | Sources collectées | 306 (+5 aujourd’hui, +24 cette semaine) |
-| Sources vérifiées | 663 aujourd’hui, 1 263 cette semaine |
-| Sources refusées | 613 aujourd’hui, 1 189 cette semaine |
+| Sources vérifiées | 664 aujourd’hui, 1 264 cette semaine |
+| Sources refusées | 613 aujourd’hui, 1 186 cette semaine |
 | Réputation excellente | 55,4 % |
 | Bonne réputation | 44,4 % |
-| Réseaux (ASN) différents | 25 595 |
+| Réseaux (ASN) différents | 25 607 |
 | Pays différents | 226 |
 | Formats de sortie | 3 |
 | Dernier scrap | 02.01.2027 à 09:17 |
